@@ -1,0 +1,6 @@
+{
+  "name": "워크투게더: 함께 일하고, 함께 협력하다",
+  "description": "Work Walk Together - 사회복지 사례관리 통합 솔루션 (함께 일하고, 함께 협력하다)",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
